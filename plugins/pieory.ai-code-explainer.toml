@@ -9,3 +9,18 @@ sha256 = "5b83a589d0cb3e512b9b62b48190c4e2cf59d534fe67ffb410dffaa6dc3c1c0a"
 version = "0.3.1"
 package = "https://github.com/gggtttfff/openidea-ai-code-explainer/releases/download/v0.3.1/pieory.ai-code-explainer-0.3.1.oiplugin"
 sha256 = "cce65bc3c3e6b7aeee96795146700a7eb65c00c55b34e65e375a8bba0c8127ba"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/gggtttfff/openidea-ai-code-explainer/releases/download/v0.3.2/pieory.ai-code-explainer-0.3.2.oiplugin"
+sha256 = "16285985bdd00f15aa8445b6dedb4b5f78a214fd2370b0c9aafc05403ee594b2"
+
+[[versions]]
+version = "0.3.3"
+package = "https://github.com/gggtttfff/openidea-ai-code-explainer/releases/download/v0.3.3/pieory.ai-code-explainer-0.3.3.oiplugin"
+sha256 = "a3fc75175db06dc87120ea8ca9d2989571332912b0dc737ac6c7259bbe2cc331"
+
+[[versions]]
+version = "0.3.4"
+package = "https://github.com/gggtttfff/openidea-ai-code-explainer/releases/download/v0.3.4/pieory.ai-code-explainer-0.3.4.oiplugin"
+sha256 = "608b7ed2e52298552475d23823a9c5be6d33def3a0ebf7dcaf07642c262bc833"
