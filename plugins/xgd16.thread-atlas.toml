@@ -1,0 +1,6 @@
+repository = "https://github.com/xgd16/thread-atlas"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/xgd16/thread-atlas/releases/download/v0.1.2/xgd16.thread-atlas-0.1.2.oiplugin"
+sha256 = "edb37432fccdd6fda2c33e6dc512ce2920969c1dbe93078b3b2b26c793b3897e"
