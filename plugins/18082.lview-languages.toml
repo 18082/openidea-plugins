@@ -1,5 +1,4 @@
 repository = "https://github.com/18082/openidea-leaf-language"
-suggest = ["*.lview", "*.lsc", "*.lwm"]
 
 [[versions]]
 version = "0.2.0"
